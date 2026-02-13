@@ -1,0 +1,20 @@
+import java.util.List;
+import java.util.concurrent.CopyOnWriteArrayList;
+
+public class CopyOnWriteArrayListDemo {
+    public static void main(String[] args) {
+        List<String> shoppingList = new CopyOnWriteArrayList<>();
+            shoppingList.add("Milk");
+            shoppingList.add("Eggs");
+            shoppingList.add("Bread");
+        System.out.println("Initial huzz list:" + shoppingList);
+
+        for(String item : shoppingList) {
+            System.out.println(item);
+            if(item.equals("Eggs")) {
+                shoppingList.add("Butter");
+            }
+        }
+        System.out.println("New huzz list"+ shoppingList);
+    }
+}
